@@ -1,2 +1,2 @@
 FEE = 5
-LIMIT = 500
+LIMIT = 2251
